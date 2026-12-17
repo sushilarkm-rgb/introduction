@@ -4,9 +4,12 @@ Welcome to my GitHub! I'm **Sushil Khadka**, also known as **Mount Ark**.
 
 I'm currently studying in **Nepal** 🇳🇵 and I'm a learner who enjoys discovering new things, building my skills step by step, and turning curiosity into practical knowledge.
 
+I am also the **founder of Varkonex**, a company from Nepal 🇳🇵.
+
 ## 🌱 About Me
 
 - 🎓 I am currently continuing my studies in Nepal.
+- 🏢 I am the founder of **Varkonex**, a company in Nepal.
 - 📚 I love learning and improving myself every day.
 - 💻 I enjoy programming and building things with code.
 - 💡 I am curious about technology and how things work.
@@ -42,6 +45,13 @@ I am always learning new languages, tools, and technologies to improve my progra
 
 ## 🤝 Let's Connect
 
-Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey here on GitHub.
+Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey here on GitHub. You can also connect with me through social media and email:
+
+- 📸 **Instagram:** Connect with me on Instagram
+- 📘 **Facebook:** Connect with me on Facebook
+- 📧 **Gmail:** [technicalvarkonex@gmail.com](mailto:technicalvarkonex@gmail.com)
+- 🐙 **GitHub:** [sushilarkm-rgb](https://github.com/sushilarkm-rgb)
+
+I would love to connect with learners, creators, and people who are interested in technology and new ideas.
 
 — **Sushil Khadka (Mount Ark)**
