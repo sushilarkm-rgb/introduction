@@ -47,6 +47,10 @@ I am also the **founder of Varkonex**, a company from Nepal 🇳🇵.
 
 I am always learning new languages, tools, and technologies to improve my programming skills and build useful projects.
 
+## 📚 Learning Resources
+
+- 🗄️ [Advanced SQL Database Guide & Tips](ADVANCED_SQL_GUIDE.md) — database design, normalization, indexes, joins, CTEs, window functions, transactions, performance, and security tips.
+
 ## 🎯 My Goals
 
 - Keep learning and developing new skills.
