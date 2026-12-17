@@ -25,9 +25,19 @@ I am also the **founder of Varkonex**, a company from Nepal 🇳🇵.
 
 ### Programming Languages
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,html,css,php,mysql,vscode,git,github" alt="Programming languages and tools" />
+</p>
+
 - 🐍 **Python**
 - 🔵 **C**
+- ➕ **C++**
 - ☕ **Java**
+- 🟨 **JavaScript**
+- 🌐 **HTML**
+- 🎨 **CSS**
+- 🐘 **PHP**
+- 🗄️ **SQL / MySQL**
 - ✨ And more as I continue learning and exploring
 
 ### Tools
@@ -35,7 +45,7 @@ I am also the **founder of Varkonex**, a company from Nepal 🇳🇵.
 - 🧑‍💻 **Visual Studio Code (VS Code)**
 - 🐙 **GitHub**
 
-I am always learning new languages, tools, and technologies to improve my programming skills and build better projects.
+I am always learning new languages, tools, and technologies to improve my programming skills and build useful projects.
 
 ## 🎯 My Goals
 
@@ -50,7 +60,7 @@ I am always learning new languages, tools, and technologies to improve my progra
 
 ## 🤝 Let's Connect
 
-Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey here on GitHub. You can also connect with me through social media and email:
+Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey.
 
 - 📸 **Instagram:** [@mountark02](https://www.instagram.com/mountark02/)
 - 📘 **Facebook:** [Varkonex](https://www.facebook.com/varkonexofficial.page)
@@ -58,5 +68,3 @@ Thanks for visiting my profile. Feel free to explore my repositories and follow 
 - 🐙 **GitHub:** [sushilarkm-rgb](https://github.com/sushilarkm-rgb)
 
 I would love to connect with learners, creators, and people who are interested in technology and new ideas.
-
-— **Sushil Khadka (Mount Ark)**
