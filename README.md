@@ -47,7 +47,7 @@ I am always learning new languages, tools, and technologies to improve my progra
 
 Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey here on GitHub. You can also connect with me through social media and email:
 
-- 📸 **Instagram:** Connect with me on Instagram
+- 📸 **Instagram:** [@mountark02](https://www.instagram.com/mountark02/)
 - 📘 **Facebook:** Connect with me on Facebook
 - 📧 **Gmail:** [technicalvarkonex@gmail.com](mailto:technicalvarkonex@gmail.com)
 - 🐙 **GitHub:** [sushilarkm-rgb](https://github.com/sushilarkm-rgb)
