@@ -8,9 +8,26 @@ I'm currently studying in **Nepal** 🇳🇵 and I'm a learner who enjoys discov
 
 - 🎓 I am currently continuing my studies in Nepal.
 - 📚 I love learning and improving myself every day.
+- 💻 I enjoy programming and building things with code.
 - 💡 I am curious about technology and how things work.
 - 🛠️ I enjoy exploring new tools, ideas, and ways of solving problems.
 - 🚀 I believe small, consistent steps lead to big growth.
+
+## 💻 Skills & Tools
+
+### Programming Languages
+
+- 🐍 **Python**
+- 🔵 **C**
+- ☕ **Java**
+- ✨ And more as I continue learning and exploring
+
+### Tools
+
+- 🧑‍💻 **Visual Studio Code (VS Code)**
+- 🐙 **GitHub**
+
+I am always learning new languages, tools, and technologies to improve my programming skills and build better projects.
 
 ## 🎯 My Goals
 
