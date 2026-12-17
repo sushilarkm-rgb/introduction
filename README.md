@@ -48,7 +48,7 @@ I am always learning new languages, tools, and technologies to improve my progra
 Thanks for visiting my profile. Feel free to explore my repositories and follow my learning journey here on GitHub. You can also connect with me through social media and email:
 
 - 📸 **Instagram:** [@mountark02](https://www.instagram.com/mountark02/)
-- 📘 **Facebook:** [Varkonex](https://www.facebook.com/varkonexofficilal.ark)
+- 📘 **Facebook:** [Varkonex](https://www.facebook.com/varkonexofficial.page)
 - 📧 **Gmail:** [technicalvarkonex@gmail.com](mailto:technicalvarkonex@gmail.com)
 - 🐙 **GitHub:** [sushilarkm-rgb](https://github.com/sushilarkm-rgb)
 
