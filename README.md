@@ -6,6 +6,11 @@ I'm currently studying in **Nepal** 🇳🇵 and I'm a learner who enjoys discov
 
 I am also the **founder of Varkonex**, a company from Nepal 🇳🇵.
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sushilarkm-rgb&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/sushilarkm-rgb?label=Followers&style=flat&color=blue&logo=github" alt="GitHub followers" />
+</p>
+
 ## 🌱 About Me
 
 - 🎓 I am currently continuing my studies in Nepal.
